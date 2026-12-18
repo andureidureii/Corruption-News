@@ -1,0 +1,3 @@
+# Netlify serves the map page from the site folder. No build step is needed.
+[build]
+  publish = "site"
