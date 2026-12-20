@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "d": "2026-12-20",
+  "r": "1100000000",
+  "p": "1108200000",
+  "c": null,
+  "cat": "Procurement irregularity",
+  "st": "Complaint filed",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "2 ex-NHA chiefs, 5 others face graft raps over alleged P227.7-M irregular disbursement",
+  "url": "https://mb.com.ph/article/10949226/philippines/national/2-ex-nha-chiefs-5-others-face-graft-raps-over-alleged-p2277-m-irregular-disbursement",
+  "urls": [
+   "https://mb.com.ph/article/10949226/philippines/national/2-ex-nha-chiefs-5-others-face-graft-raps-over-alleged-p2277-m-irregular-disbursement"
+  ],
+  "src": 1,
+  "conf": "medium",
+  "why": "place needs a check"
+ },
+ {
+  "d": "2026-12-20",
+  "r": null,
+  "p": null,
+  "c": null,
+  "cat": "Graft or malversation",
+  "st": "Allegation",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "Philippine flood resilience needs both engineering and nature",
+  "url": "https://mb.com.ph/article/10949248/environment-and-sustainability/philippine-flood-resilience-needs-both-engineering-and-nature",
+  "urls": [
+   "https://mb.com.ph/article/10949248/environment-and-sustainability/philippine-flood-resilience-needs-both-engineering-and-nature"
+  ],
+  "src": 1,
+  "conf": "none",
+  "why": "no place found"
+ }
+]
