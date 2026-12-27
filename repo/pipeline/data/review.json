@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "d": "2026-12-27",
+  "r": null,
+  "p": null,
+  "c": null,
+  "cat": "Procurement irregularity",
+  "st": "Charged in court",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "YEAR-ENDER: Flood control scandal brings political heavyweights before anti-graft court",
+  "url": "https://mb.com.ph/article/10949977/philippines/national/year-ender-flood-control-scandal-brings-political-heavyweights-before-anti-graft-court",
+  "urls": [
+   "https://mb.com.ph/article/10949977/philippines/national/year-ender-flood-control-scandal-brings-political-heavyweights-before-anti-graft-court"
+  ],
+  "src": 1,
+  "conf": "none",
+  "why": "no place found"
+ }
+]
