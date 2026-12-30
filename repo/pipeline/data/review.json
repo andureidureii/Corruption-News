@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "d": "2026-12-30",
+  "r": null,
+  "p": null,
+  "c": null,
+  "cat": "Graft or malversation",
+  "st": "Allegation",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "Channel you inner Rizal, De Lima tells Pinoys on Rizal Day",
+  "url": "https://mb.com.ph/article/10950308/philippines/national/channel-you-inner-rizal-de-lima-tells-pinoys-on-rizal-day",
+  "urls": [
+   "https://mb.com.ph/article/10950308/philippines/national/channel-you-inner-rizal-de-lima-tells-pinoys-on-rizal-day"
+  ],
+  "src": 1,
+  "conf": "none",
+  "why": "no place found"
+ }
+]
