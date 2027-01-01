@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "d": "2027-01-02",
+  "r": null,
+  "p": null,
+  "c": null,
+  "cat": "Graft or malversation",
+  "st": "Allegation",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "Buffers are strong, yet AMRO sees cracks forming in Philippine loans",
+  "url": "https://mb.com.ph/article/10950437/business/banking-finance/buffers-are-strong-yet-amro-sees-cracks-forming-in-philippine-loans",
+  "urls": [
+   "https://mb.com.ph/article/10950437/business/banking-finance/buffers-are-strong-yet-amro-sees-cracks-forming-in-philippine-loans"
+  ],
+  "src": 1,
+  "conf": "none",
+  "why": "no place found"
+ },
+ {
+  "d": "2027-01-01",
+  "r": null,
+  "p": null,
+  "c": null,
+  "cat": "Graft or malversation",
+  "st": "Allegation",
+  "tier": "National outlet",
+  "outlet": "Manila Bulletin",
+  "t": "Ping's most provocative New Year\u2019s wish is for greedy politicians to 'choke on pork'",
+  "url": "https://mb.com.ph/article/10950430/philippines/national/pings-most-provocative-new-years-wish-is-for-greedy-politicians-to-choke-on-pork",
+  "urls": [
+   "https://mb.com.ph/article/10950430/philippines/national/pings-most-provocative-new-years-wish-is-for-greedy-politicians-to-choke-on-pork"
+  ],
+  "src": 1,
+  "conf": "none",
+  "why": "no place found"
+ }
+]
